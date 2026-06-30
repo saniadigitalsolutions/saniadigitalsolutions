@@ -1,0 +1,11 @@
+# robots.txt for Sania Digital Solutions
+# https://saniadigitalsolutions.com/
+
+User-agent: *
+Allow: /
+
+# Block nothing — the entire site is public.
+# (Add Disallow rules here later for any admin or staging paths.)
+
+# Sitemap location
+Sitemap: https://saniadigitalsolutions.com/sitemap.xml
